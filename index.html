@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شبكتي، تنزيل التطبيق</title>
+<meta name="description" content="شبكتي: اعرف من على الواي فاي في بيتك، واحظر أو أوقف أي جهاز، وقِس سرعتك. مجاني وبلا إعلانات.">
+<meta name="theme-color" content="#10284F">
+<meta property="og:title" content="شبكتي">
+<meta property="og:description" content="اعرف من على الواي فاي في بيتك. مجاني وبلا إعلانات.">
+<meta property="og:image" content="https://baraa1985.github.io/shabakati-app/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://baraa1985.github.io/shabakati-app/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <span class="name"><img src="icon.png" alt="" width="40" height="40"><span lang-ar>شبكتي</span><span lang-en>Shabakati</span></span>
+    <button class="lang" id="lang" type="button" lang="en">English</button>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1><span lang-ar>اعرف من على الواي فاي في بيتك</span><span lang-en>See who is on your home Wi-Fi</span></h1>
+      <p class="pitch"><span lang-ar>شبكتي تطبيق مجاني لأندرويد، بلا إعلانات. يعرض أجهزة شبكتك، ومنه تحظر جهازاً أو توقفه وقتاً محدداً.</span><span lang-en>Shabakati is a free Android app with no ads. It shows the devices on your network and lets you block one, or pause it for a while.</span></p>
+      <a class="download" id="apk" href="https://github.com/baraa1985/shabakati-app/releases/latest"><span lang-ar>تنزيل لأندرويد</span><span lang-en>Download for Android</span></a>
+      <p class="meta" id="meta" aria-live="polite"></p>
+      <p class="meta"><span lang-ar>التحكم في الأجهزة يحتاج راوتر TP-Link مناسباً. <a href="#routers">هل راوترك منها؟</a></span><span lang-en>Controlling devices needs a suitable TP-Link router. <a href="#routers">Is yours one?</a></span></p>
+    </div>
+    <div class="phone">
+      <img lang-ar src="shots/home-ar.webp" width="640" height="1386" alt="الصفحة الرئيسية: الراوتر في الوسط والأجهزة حوله كالنجوم">
+      <img lang-en src="shots/home-en.webp" width="640" height="1386" alt="Home page: the router in the middle with devices around it like stars">
+    </div>
+  </section>
+
+  <section>
+    <h2><span lang-ar>ماذا يفعل؟</span><span lang-en>What it does</span></h2>
+    <ul class="thread">
+      <li><span class="star big"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H4zM2 19h20"/></svg></span><div><h3><span lang-ar>يعرض كل جهاز متصل</span><span lang-en>Shows every connected device</span></h3><p><span lang-ar>باسمه ونوع اتصاله، وينبّهك عند دخول جهاز جديد إن شغّلت التنبيه.</span><span lang-en>With its name and connection, and an alert when a new one joins, if you turn alerts on.</span></p></div></li>
+      <li><span class="star"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg></span><div><h3><span lang-ar>يحظر جهازاً أو يوقفه مؤقتاً</span><span lang-en>Blocks a device or pauses it</span></h3><p><span lang-ar>وتستطيع فك الحظر من المكان نفسه متى شئت.</span><span lang-en>And you can unblock it from the same place whenever you like.</span></p></div></li>
+      <li><span class="star big"><svg viewBox="0 0 24 24"><path d="M19 14.5A8 8 0 1 1 9.5 5a6.5 6.5 0 0 0 9.5 9.5z"/></svg></span><div><h3><span lang-ar>وقت نوم لأجهزة الأولاد</span><span lang-en>Bedtime for the kids’ devices</span></h3><p><span lang-ar>اجمع أجهزتهم في مجموعة واختر الساعات. ينفّذه هاتفك، فيجب أن يبقى في البيت. هذه الميزة ما زالت تجريبية.</span><span lang-en>Put them in a group and choose the hours. Your phone carries it out, so it must stay at home. This feature is still experimental.</span></p></div></li>
+      <li><span class="star"><svg viewBox="0 0 24 24"><path d="M4 17a8.5 8.5 0 1 1 16 0M12 15l4-5"/></svg></span><div><h3><span lang-ar>يحسب الاستهلاك ويحدد السرعة</span><span lang-en>Counts data and limits speed</span></h3><p><span lang-ar>لكل جهاز، في الراوترات التي تسمح بذلك.</span><span lang-en>For each device, on routers that allow it.</span></p></div></li>
+      <li><span class="star big"><svg viewBox="0 0 24 24"><path d="M3 9.5a13 13 0 0 1 18 0M6.5 13a8 8 0 0 1 11 0M10 16.5a3 3 0 0 1 4 0M12 19.5h.01"/></svg></span><div><h3><span lang-ar>أدوات تعمل مع أي راوتر</span><span lang-en>Tools that work with any router</span></h3><p><span lang-ar>قياس السرعة، وزمن الاستجابة، ومقارنة DNS، وأفضل قناة واي فاي، وسجل الانقطاعات.</span><span lang-en>Speed test, response times, DNS comparison, the best Wi-Fi channel, and an outage log.</span></p></div></li>
+    </ul>
+  </section>
+
+  <section class="shots" aria-label="صور من التطبيق">
+    <figure><div class="phone"><img lang-ar src="shots/devices-ar.webp" width="640" height="1386" loading="lazy" alt="قائمة الأجهزة واستهلاك كل منها"><img lang-en src="shots/devices-en.webp" width="640" height="1386" loading="lazy" alt="The device list with what each one used"></div><figcaption><span lang-ar>الأجهزة</span><span lang-en>Devices</span></figcaption></figure>
+    <figure><div class="phone"><img lang-ar src="shots/device-ar.webp" width="640" height="1386" loading="lazy" alt="صفحة جهاز مع أزرار الإيقاف المؤقت وتحديد السرعة والحظر"><img lang-en src="shots/device-en.webp" width="640" height="1386" loading="lazy" alt="One device, with buttons to pause, limit speed and block"></div><figcaption><span lang-ar>التحكم في جهاز</span><span lang-en>One device</span></figcaption></figure>
+    <figure><div class="phone"><img lang-ar src="shots/group-ar.webp" width="640" height="1386" loading="lazy" alt="مجموعة أجهزة الأولاد ووقت نومها"><img lang-en src="shots/group-en.webp" width="640" height="1386" loading="lazy" alt="The kids’ group and its bedtime"></div><figcaption><span lang-ar>مجموعة ووقت نوم</span><span lang-en>Group and bedtime</span></figcaption></figure>
+  </section>
+  <p class="note"><span lang-ar>الأجهزة والأرقام في الصور أمثلة.</span><span lang-en>The devices and numbers in the pictures are examples.</span></p>
+
+  <section id="routers">
+    <h2><span lang-ar>هل يعمل مع راوترك؟</span><span lang-en>Does it work with your router?</span></h2>
+    <dl class="routers">
+      <div><dt><bdi>TP-Link Archer AX55</bdi></dt><dd><span lang-ar>جُرّب على راوتر حقيقي: الأجهزة، والحظر، وإعدادات الواي فاي، وشبكة الضيوف، وإعادة التشغيل.</span><span lang-en>Tried on a real router: devices, blocking, Wi-Fi settings, guest network and restart.</span></dd></div>
+      <div><dt><bdi>TP-Link Archer C20</bdi></dt><dd><span lang-ar>جُرّب على راوتر حقيقي: الأجهزة والحظر. لا يحدد السرعة ولا يغيّر إعدادات الواي فاي.</span><span lang-en>Tried on a real router: devices and blocking. No speed limits or Wi-Fi settings.</span></dd></div>
+      <div><dt><span lang-ar>راوترات TP-Link أخرى</span><span lang-en>Other TP-Link routers</span></dt><dd><span lang-ar>قد يعمل التحكم في بعضها، لكنه لم يُجرَّب.</span><span lang-en>Control may work on some of them, but it is untested.</span></dd></div>
+      <div><dt><span lang-ar>شركات أخرى</span><span lang-en>Other brands</span></dt><dd><span lang-ar>تعمل الأدوات والبحث عن الأجهزة، ويفتح التطبيق صفحة الراوتر. الحظر من التطبيق غير متاح.</span><span lang-en>The tools and the device search work, and the app opens the router’s own page. Blocking from the app is not available.</span></dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2><span lang-ar>التثبيت</span><span lang-en>Install</span></h2>
+    <ol class="steps">
+      <li><h3><span lang-ar>اضغط «تنزيل لأندرويد»</span><span lang-en>Tap “Download for Android”</span></h3><p><span lang-ar>ينزل ملف التطبيق إلى هاتفك.</span><span lang-en>The app file downloads to your phone.</span></p></li>
+      <li><h3><span lang-ar>افتح الملف</span><span lang-en>Open the file</span></h3><p><span lang-ar>إن سألك الهاتف، فاسمح بالتثبيت من هذا المصدر ثم ارجع.</span><span lang-en>If your phone asks, allow installs from this source and go back.</span></p></li>
+      <li><h3><span lang-ar>اتصل بالواي فاي وافتح «شبكتي»</span><span lang-en>Join your Wi-Fi and open Shabakati</span></h3><p><span lang-ar>للتحكم في الأجهزة، أدخل كلمة مرور صفحة الراوتر. وهي غير كلمة مرور الواي فاي غالباً.</span><span lang-en>To control devices, enter the password of the router’s own page. It is usually not the Wi-Fi password.</span></p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span lang-ar>أسئلة شائعة</span><span lang-en>Questions</span></h2>
+    <details><summary><span lang-ar>هاتفي يحذّرني من «مصدر غير معروف»</span><span lang-en>My phone warns about an “unknown source”</span></summary><p><span lang-ar>يعرض أندرويد هذا التحذير لأي تطبيق من خارج Google Play. نزّل «شبكتي» من هذه الصفحة فقط.</span><span lang-en>Android shows this for any app from outside Google Play. Only download Shabakati from this page.</span></p></details>
+    <details><summary><span lang-ar>ظهر لي «لم يتم تثبيت التطبيق»</span><span lang-en>It says “App not installed”</span></summary><p><span lang-ar>قد يكون هاتفك من الهواتف القديمة (<bdi>32-bit</bdi>). جرّب <a class="old" href="https://github.com/baraa1985/shabakati-app/releases/latest">الملف الخاص بها</a>.</span><span lang-en>Your phone may be an older 32-bit one. Try <a class="old" href="https://github.com/baraa1985/shabakati-app/releases/latest">the file made for those</a>.</span></p></details>
+    <details><summary><span lang-ar>هل تُرسل كلمة مرور الراوتر إلى أحد؟</span><span lang-en>Is my router password sent to anyone?</span></summary><p><span lang-ar>لا. تُرسل إلى راوترك فقط داخل شبكتك. وإن اخترت حفظها، تبقى مشفّرة على هاتفك.</span><span lang-en>No. It goes only to your router, inside your network. If you choose to save it, it stays encrypted on your phone.</span></p></details>
+    <details><summary><span lang-ar>لماذا يطلب إذن الموقع؟</span><span lang-en>Why does it ask for location?</span></summary><p><span lang-ar>لأن أندرويد لا يعرض اسم الواي فاي والشبكات القريبة إلا بهذا الإذن. لا يقرأ التطبيق مكانك، ويمكنك الرفض.</span><span lang-en>Android only shows the Wi-Fi name and nearby networks with this permission. The app does not read where you are, and you can refuse.</span></p></details>
+    <details><summary><span lang-ar>كيف أحصل على إصدار جديد؟</span><span lang-en>How do I get a new version?</span></summary><p><span lang-ar>لا يحدّث التطبيق نفسه. ارجع إلى هذه الصفحة، ونزّل الملف الجديد وثبّته فوق القديم. تبقى بياناتك كما هي.</span><span lang-en>The app does not update itself. Come back here, download the new file and install it over the old one. Your data stays.</span></p></details>
+    <details><summary><span lang-ar>هل يعمل على آيفون؟</span><span lang-en>Does it work on iPhone?</span></summary><p><span lang-ar>لا، على أندرويد 7 وأحدث فقط.</span><span lang-en>No, only on Android 7 and later.</span></p></details>
+  </section>
+
+  <section>
+    <h2><span lang-ar>خصوصيتك</span><span lang-en>Your privacy</span></h2>
+    <p><span lang-ar>لا حساب ولا إعلانات ولا تتبّع. أسماء أجهزتك وكلمة مرورك تبقى على هاتفك. <a href="privacy.html">اقرأ سياسة الخصوصية</a></span><span lang-en>No account, no ads, no tracking. Your device names and password stay on your phone. <a href="privacy.html">Read the privacy policy</a></span></p>
+  </section>
+</main>
+<footer>
+  <p><a href="mailto:appsonline18@gmail.com"><span lang-ar>راسلنا بالبريد</span><span lang-en>Email us</span></a><a href="https://www.facebook.com/appsonline18/" rel="noopener"><span lang-ar>فيسبوك</span><span lang-en>Facebook</span></a></p>
+  <p><span lang-ar>استعمله على شبكتك أو شبكة سمح لك صاحبها. «شبكتي» تطبيق مستقل لا علاقة له بشركة TP-Link.</span><span lang-en>Use it on your own network, or with its owner’s permission. Shabakati is independent and not connected with TP-Link.</span></p>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
