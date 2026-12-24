@@ -6,13 +6,11 @@ let release; // undefined: unknown, null: nothing published yet
 function showRelease() {
   if (!meta || release === undefined) return;
   const ar = root.lang === 'ar';
-  const file = end => release && release.assets.find(a => a.name.endsWith(end));
-  const apk = file('arm64-v8a.apk'), old = file('armeabi-v7a.apk');
+  const apk = release && release.assets.find(a => a.name.endsWith('.apk'));
   if (!apk) { meta.textContent = ar ? 'لم يُنشر ملف التطبيق بعد.' : 'The app file is not published yet.'; return; }
   const version = release.tag_name.replace(/^v/, ''), size = Math.round(apk.size / 1048576);
   meta.textContent = ar ? `الإصدار ${version}، \u2066${size} MB\u2069، لأندرويد 7 وأحدث` : `Version ${version}, ${size} MB, for Android 7 and later`;
   document.getElementById('apk').href = apk.browser_download_url;
-  if (old) document.querySelectorAll('.old').forEach(a => { a.href = old.browser_download_url; });
 }
 function setLanguage(l) {
   root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr';
